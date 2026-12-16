@@ -1,6 +1,6 @@
 # Case Study 1
 
-## Monocular Depth Estimation Using YOLO26n-Depth: Fine-Tuning and Comparative Evaluation
+## **Monocular Depth Estimation Using YOLO26n-Depth: Fine-Tuning and Comparative Evaluation**
 
 ## 1. Background of the Study
 
