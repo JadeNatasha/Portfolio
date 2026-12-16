@@ -16,4 +16,9 @@ parts:
       - file: projects/LaboratoryActivity1
   - caption: Blog Posts
     chapters:
-      - file: projects/TDK_Blog1
+      - file: projects/Blog1
+  - caption: Case Studies
+    chapters:
+      - file: projects/GroupWork/intro
+
+  
